@@ -1,0 +1,11 @@
+# Windows x64 / CPython 3.11
+cffi==2.1.1
+cryptography==51.0.1
+numpy==2.3.5
+pycparser==3.12
+PyJWT==2.15.1
+PySide6-Essentials==6.10.3
+sherpa-onnx==2.0.4
+sherpa-onnx-core==2.0.4
+shiboken6==6.10.3
+sounddevice==0.5.6
